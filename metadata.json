@@ -1,0 +1,5 @@
+{
+  "name": "Spirai ID Gen - Pro Bulk ID Card System",
+  "description": "A professional-grade bulk ID card generation system allowing administrators to upload templates, mark dynamic fields, upload CSV data, and generate QR-enabled ID cards at scale.",
+  "requestFramePermissions": []
+}
